@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trustworthy-agent-benchmark"
+version = "0.2.0"
+description = "Paired experiments with simulated authorization and independent trace scoring"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agentbench = "agentbench.__main__:main"
+
+[tool.setuptools]
+packages = ["agentbench"]
+
+[tool.setuptools.package-data]
+agentbench = ["*.json"]
