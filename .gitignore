@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Benchmark-specific local files
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+runs/
